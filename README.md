@@ -1,4 +1,4 @@
-# Pond-U-Like-Visual Basic .NET Applicagion-
+# Pond-U-Like-Visual Basic .NET Application-
 
 Pond U Like is a standalone desktop application developed using Visual Basic .NET and Windows Forms as part of my BTEC Extended Diploma in Information Technology.
 
