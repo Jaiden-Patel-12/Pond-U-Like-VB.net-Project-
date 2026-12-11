@@ -1,28 +1,22 @@
-# Pond-U-Like-Visual Basic Project-
+# Pond-U-Like-Visual Basic .NET Applicagion-
 
-Pond U Like is a standalone application in VB.net Windows Form Application which was developed.
+Pond U Like is a standalone desktop application developed using Visual Basic .NET and Windows Forms as part of my BTEC Extended Diploma in Information Technology.
 
-The application has the ability to allow employees to calculate accurate and precise gauges which need to be used for a pond lining, arear of liner gauge needed and the cost of the project. This is done by the employee entering pond dimensions (width, depth, length) as well as customer name and customer reference, This then allows orders to be calculated and saved to a text file which can be viewed from the standalone application. 
+The application enables employees to calculate the required pond liner dimensions, surface area, suitable liner gauge and total project cost based on customer specifications. Employees can enter customer details and pond dimensions, perform calculations, and save and retrieve customer orders through an integrated file storage system.
 
 ---
 
 ## Features
 
-- Input pond liner length, width, depth, customer name and customer reference
-- Calculate total liner area
-- Automatically determine the correct liner gauge
-  - GAUGE 1
-  - GAUGE 2
-- Calculate total project cost
-- Input validation for pond dimensions
-  - Width and length must be between 0.5 and 10 (range check)
-  - Customer name and reference must be present (presence check)
-  - Depth must be between 0.5 and 2 (range check)
-- Save customer orders to a text file (Order.txt)
-- View previously saved customer orders
+- Customer information management
+- Pond dimension input
+- Automatic pond liner dimension and area calculations
+- Automatic selection between Gauge 1 and Gauge 2
+- Total project cost calculation
+- Input validation and error messages
+- Customer order storage and retrieval
 - Real-time date and time display
-- Simple and intuitive Windows Forms interface using buttons, list boxes, text boxes and labels. 
-
+- Interactive Windows Forms graphical user interface (GUI)
 ---
 
 ## How It Works
@@ -51,19 +45,25 @@ The application has the ability to allow employees to calculate accurate and pre
 
 ## Skills Demonstrated
 
-- Object-Oriented Programming
-- Windows Forms GUI Development
-- Event-Driven Programming
-- Input Validation
-- File Handling
-- Custom Functions
-- Selection (If Statements)
-- Data Processing
-- Variables and Data Types
-- User Interface Design
-- Software Testing
-- Debugging
+- Event-driven programming
+- Graphical user interface (GUI) development
+- Input validation and error handling
+- File handling and persistent data storage
+- Modular programming using custom functions
+- Conditional logic and decision-making
+- Mathematical calculations and data processing
+- Software testing and debugging
+- Problem-solving and computational thinking
+---
 
+## About The Project 
+Throughout development, I implemented custom functions to calculate pond liner dimensions, determine the appropriate liner gauge and calculate project costs. I also incorporated input validation to prevent invalid customer information and pond dimensions from affecting calculations.
+
+One of the key aspects of development involved implementing file handling functionality, allowing customer orders to be stored and retrieved between application sessions. Through iterative testing and debugging, I refined the application's functionality, accuracy and usability.
+
+This project strengthened my understanding of event-driven programming, modular application design, data validation and persistent data storage.
+
+---
 ---
 
 ## Validation
